@@ -1,0 +1,26 @@
+{
+  "name": "nynerdly-security-toolkit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+      "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nynerdly/nynerdly-security-toolkit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nynerdly/nynerdly-security-toolkit/issues"
+  },
+  "homepage": "https://github.com/Nynerdly/nynerdly-security-toolkit#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "figlet": "^1.9.4"
+  }
+}
